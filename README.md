@@ -3,6 +3,10 @@
 
 FocusMate is a frontend web application designed to help students manage their study sessions, daily goals, and study rooms. It combines a Pomodoro timer with task management and session tracking in a single dashboard.
 
+## Live Demo
+
+https://ariyakatti.github.io/focusmate/
+
 ## Features
 
 ### Pomodoro Timer
