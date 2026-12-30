@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>FocusMate.</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#timer">Focus Timer</a>
+                <a href="#rooms">Study Rooms</a>
+                <a href="#goals">My Goals</a>
+            </nav>
+
+            <p class="sidebar-bottom">Stay focused. Stay consistent.</p>
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <header>
+                <div>
+                    <p class="greeting">YOUR PERSONAL STUDY SPACE</p>
+                    <h1>Welcome back!</h1>
+                    <p>Ready to make today productive?</p>
+                </div>
+            </header>
+
+
+            <!-- STATISTICS -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Study Time Today</p>
+                    <h2 id="studyTime">0 min</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Sessions Completed</p>
+                    <h2 id="sessions">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Current Streak</p>
+                    <h2 id="streak">0 days</h2>
+                </div>
+
+            </section>
+
+
+            <!-- TIMER -->
+            <section class="section" id="timer">
+                <h2>Focus Timer</h2>
+
+                <div class="timer-card">
+                    <p>TIME TO FOCUS</p>
+                    <h1 id="timerDisplay">25:00</h1>
+
+                    <div class="timer-buttons">
+                        <button id="startBtn">Start</button>
+                        <button id="resetBtn">Reset</button>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- STUDY ROOMS -->
+            <section class="section" id="rooms">
+                <h2>Study Rooms</h2>
+
+                <div class="rooms-container" id="roomsContainer">
+
+                    <div class="room-card">
+                        <h3>Mathematics</h3>
+                        <p>Preparing for exams</p>
+                        <span>4 members</span>
+                        <button class="join-btn">Join Room</button>
+                    </div>
+
+                    <div class="room-card">
+                        <h3>Programming</h3>
+                        <p>Learning JavaScript</p>
+                        <span>6 members</span>
+                        <button class="join-btn">Join Room</button>
+                    </div>
+
+                    <div class="room-card">
+                        <h3>Competitive Coding</h3>
+                        <p>Solving daily problems</p>
+                        <span>3 members</span>
+                        <button class="join-btn">Join Room</button>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- GOALS -->
+            <section class="section" id="goals">
+                <h2>Daily Goals</h2>
+
+                <div class="goals-card">
+
+                    <div class="goal-input">
+                        <input
+                            type="text"
+                            id="goalInput"
+                            placeholder="Enter a new study goal..."
+                        >
+                        <button id="addGoalBtn">Add Goal</button>
+                    </div>
+
+                  <ul id="goalList"></ul>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
